@@ -1,0 +1,9 @@
+{
+  "ego-Facebook": {
+    "graph_id": "ego-Facebook",
+    "dataset": "SNAP",
+    "num_nodes": 4039,
+    "num_edges": 88234,
+    "path": "data/graphs/ego-Facebook.edgelist"
+  }
+}
